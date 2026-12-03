@@ -5,7 +5,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 // CONTACT FORM -> GOOGLE SHEETS
 // Paste your Apps Script "Web app URL" here (see google-apps-script.gs)
 // ---------------------------------------------------------------
-const SHEET_URL = "PASTE_YOUR_WEB_APP_URL_HERE";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwPrp-UB6gzDzGxlbPKLB3vcBIQWOTMEH8FBpJ50gilSdjEfveZbJfv4eUd9GwTSZ3G/exec";
 
 const form = document.getElementById("contact-form");
 const statusEl = document.getElementById("form-status");
