@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- 1. HEAD: info for the browser & Google, not shown on the page -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manish | Automation & CRM Developer</title>
+  <meta name="description" content="Manish builds automations and CRM systems that remove repetitive work, so leads, data and follow-ups move on their own.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 2. HEADER / NAVIGATION -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Manish, home">
+        <img src="manish.png" alt="" class="logo-pic">
+        <span class="logo-text">
+          <strong>Manish</strong>
+          <small>Automation &amp; CRM</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#services" class="nav-link">What I do</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="btn btn-small">Let's talk <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 3. HERO: the first thing people see -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Automation &amp; CRM Developer</p>
+        <h1>Hi, I'm Manish <span class="wave">👋</span><br>
+          I make your business <em>run itself</em>.</h1>
+        <p class="lead">
+          I build automations and CRM systems that take repetitive work off your team's plate.
+          Leads get captured, follow-ups go out on time, and your data stays in one place,
+          without anyone copying and pasting.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Get in touch</a>
+          <a href="#services" class="btn btn-ghost">See what I do</a>
+        </div>
+      </div>
+      <!-- Animated photo: spinning gradient ring + gentle float + floating badges (all CSS) -->
+      <div class="portrait">
+        <div class="ring"></div>
+        <img src="manish.png" alt="Manish" class="photo" width="400" height="400">
+        <span class="chip chip-1">⚙️ Automations</span>
+        <span class="chip chip-2">📇 CRM</span>
+        <span class="chip chip-3"><i class="dot"></i> Open to work</span>
+      </div>
+    </section>
+
+    <!-- 4. SERVICES -->
+    <section id="services" class="section container">
+      <h2>What I do</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Workflow automation</h3>
+          <p>Turn manual, repeated tasks into workflows that run on their own: form submissions, reminders, reports and hand-offs.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📇</div>
+          <h3>CRM setup &amp; customization</h3>
+          <p>Pipelines, custom fields, tags and dashboards set up around how your team actually sells and supports customers.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🔗</div>
+          <h3>Integrations &amp; APIs</h3>
+          <p>Connect the tools you already use, like forms, email, sheets, calendars and payments, so data moves between them automatically.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT -->
+    <section id="about" class="section container about">
+      <h2>About me</h2>
+      <p>
+        I like finding the boring, repetitive parts of a business and making them disappear.
+        Most teams lose hours every week moving information between apps, chasing leads that
+        slipped through, or rebuilding the same report. I design systems that handle that in
+        the background, so people can spend their time on the work that needs a human.
+      </p>
+      <ul class="tags">
+        <li>CRM Pipelines</li><li>Lead Capture</li><li>Email &amp; SMS Automation</li>
+        <li>Webhooks</li><li>Google Workspace</li><li>APIs</li>
+      </ul>
+    </section>
+
+    <!-- 6. CONTACT FORM: sends data to Google Sheets (see script.js) -->
+    <section id="contact" class="section container">
+      <div class="contact">
+
+        <!-- Left: why reach out + what happens next -->
+        <div class="contact-info">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let's automate the boring stuff.</h2>
+          <p class="muted">
+            Tell me which task you keep doing by hand, or where leads keep slipping through.
+            I'll reply with ideas on how to automate it. No obligation.
+          </p>
+
+          <ol class="steps">
+            <li><span>1</span><div><strong>You send a message</strong><p>A few lines about your tools and the problem is enough.</p></div></li>
+            <li><span>2</span><div><strong>I reply within 24 hours</strong><p>With questions or a first idea of how to solve it.</p></div></li>
+            <li><span>3</span><div><strong>We plan it together</strong><p>A quick call to agree on the setup, timeline and cost.</p></div></li>
+          </ol>
+
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-card">
+            <span class="social-icon" aria-hidden="true">in</span>
+            <span><strong>Prefer LinkedIn?</strong><small>Message me there</small></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Right: the form card (sends to Google Sheets, see script.js) -->
+        <div class="form-card">
+          <form id="contact-form" class="form" novalidate>
+            <fieldset class="full topics">
+              <legend>What do you need help with?</legend>
+              <label><input type="radio" name="topic" value="Automation" checked><span>⚙️ Automation</span></label>
+              <label><input type="radio" name="topic" value="CRM setup"><span>📇 CRM setup</span></label>
+              <label><input type="radio" name="topic" value="Integration"><span>🔗 Integration</span></label>
+              <label><input type="radio" name="topic" value="Something else"><span>💬 Something else</span></label>
+            </fieldset>
+
+            <label>Your name
+              <input type="text" name="name" required autocomplete="name" placeholder="Jane Smith">
+            </label>
+            <label>Email
+              <input type="email" name="email" required autocomplete="email" placeholder="jane@company.com">
+            </label>
+            <label class="full">Message
+              <textarea name="message" rows="5" required maxlength="2000"
+                placeholder="E.g. Every new lead from our website form gets copied into the CRM by hand…"></textarea>
+              <span class="counter"><span id="char-count">0</span>/2000</span>
+            </label>
+
+            <!-- Honeypot: hidden from humans; bots fill it in, and we ignore those -->
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <button type="submit" class="btn full send-btn">Send message <span aria-hidden="true">→</span></button>
+            <p id="form-status" class="form-status full" role="status"></p>
+          </form>
+
+          <!-- Shown after a successful send -->
+          <div id="form-success" class="form-success" hidden>
+            <div class="check" aria-hidden="true">✓</div>
+            <h3>Message sent!</h3>
+            <p class="muted">Thanks for reaching out. I'll get back to you within 24 hours.</p>
+            <button type="button" id="send-another" class="btn btn-ghost">Send another message</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Manish. All rights reserved.</p>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
